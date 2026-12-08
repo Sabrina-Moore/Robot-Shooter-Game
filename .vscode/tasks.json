@@ -8,12 +8,12 @@
             "args": [
                 "-std=c++14",
                 "-g",
-                "${workspaceFolder}/main.cpp",
-                "${workspaceFolder}/Game.cpp",
-                "${workspaceFolder}/Arena.cpp",
-                "${workspaceFolder}/Player.cpp",
-                "${workspaceFolder}/Robot.cpp",
-                "${workspaceFolder}/Utilities.cpp",
+                "${workspaceFolder}/src/main.cpp",
+                "${workspaceFolder}/src/Game.cpp",
+                "${workspaceFolder}/src/Arena.cpp",
+                "${workspaceFolder}/src/Player.cpp",
+                "${workspaceFolder}/src/Robot.cpp",
+                "${workspaceFolder}/src/Utilities.cpp",
                 "-o",
                 "${workspaceFolder}/main"
             ],
