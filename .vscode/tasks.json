@@ -1,0 +1,32 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Game",
+            "type": "process",
+            "command": "/usr/bin/clang++",
+            "args": [
+                "-std=c++14",
+                "-g",
+                "${workspaceFolder}/main.cpp",
+                "${workspaceFolder}/Game.cpp",
+                "${workspaceFolder}/Arena.cpp",
+                "${workspaceFolder}/Player.cpp",
+                "${workspaceFolder}/Robot.cpp",
+                "${workspaceFolder}/Utilities.cpp",
+                "-o",
+                "${workspaceFolder}/main"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+      "group": {
+                "kind": "build",
+                "isDefault": true
+      }
+        }
+    ]
+}
